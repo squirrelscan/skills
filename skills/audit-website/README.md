@@ -1,6 +1,6 @@
 # Website audit and fix skill for Claude Code, GitHub Copilot, Codex and Cursor
 
-`audit-website` is an Agent Skills `SKILL.md` from squirrelscan: the website audit agent skill that audits a site, maps each finding to the code or content behind it, fixes in batches and re-audits until the site scores well. It runs 350+ audit rules across SEO, performance, security, technical, content, accessibility and more, through the squirrel CLI or the hosted squirrelscan MCP server. It works in Claude Code, GitHub Copilot, Codex, Cursor and other coding agents, and is the general fix loop the narrower squirrelscan skills hand back to.
+`audit-website` is an Agent Skills `SKILL.md` from squirrelscan: the website audit agent skill that audits a site, maps each finding to the code or content behind it, fixes in batches and re-audits until the site scores well. It runs 370+ audit rules across SEO, performance, security, technical, content, accessibility and more, through the squirrel CLI or the hosted squirrelscan MCP server. It works in Claude Code, GitHub Copilot, Codex, Cursor and other coding agents, and is the general fix loop the narrower squirrelscan skills hand back to.
 
 ## What it does
 
