@@ -1,6 +1,6 @@
 # squirrelscan skill: website audits from Claude Code, GitHub Copilot, Codex and Cursor
 
-`squirrelscan` is the core Agent Skills `SKILL.md` for the squirrelscan website audit tool: the skill that teaches Claude Code, GitHub Copilot, Codex, Cursor and other coding agents to operate the `squirrel` CLI. squirrelscan crawls a site like a search engine and checks every page against 350+ audit rules in 22 categories (SEO, performance, security, accessibility, content, structured data, agent experience and more), then returns a health score and concrete, fixable findings. Use it for installing and updating the CLI, login, running audits and reading reports.
+`squirrelscan` is the core Agent Skills `SKILL.md` for the squirrelscan website audit tool: the skill that teaches Claude Code, GitHub Copilot, Codex, Cursor and other coding agents to operate the `squirrel` CLI. squirrelscan crawls a site like a search engine and checks every page against 370+ audit rules in 22 categories (SEO, performance, security, accessibility, content, structured data, agent experience and more), then returns a health score and concrete, fixable findings. Use it for installing and updating the CLI, login, running audits and reading reports.
 
 ## What it does
 
