@@ -8,17 +8,17 @@
       "files": [
         {
           "path": "README.md",
-          "sha256": "cff9127ef700a6ac59c972d17ec06a766138f843c05fb624b156b0e4d8c75f11",
+          "sha256": "e29db8dda4d6c07f6994adebe01401982720a27d7b0ae09bb77c1940b5f9121e",
           "size": 1152
         },
         {
           "path": "SKILL.md",
-          "sha256": "04cc4904e491207f951adae12525499417018faac37e6a229a02e9228f0b5a38",
+          "sha256": "42f9a603a790c012c5f0da9720f748a053d096ec2c350b4addd5bc38282157bb",
           "size": 11315
         },
         {
           "path": "agents/openai.yaml",
-          "sha256": "076717342dfe5c1ca91ec632b887d5707ba9440c2fcda1970c22516dbf30b6ea",
+          "sha256": "768c2ff9796e717e5c391a1244e028fc27635688079388923e82081e48cb1aa5",
           "size": 229
         },
         {
@@ -44,7 +44,7 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "f7b76c0d8e93c9e6edefba26bea7fefaf61fa3d88b715329d2a01da3b340ac44",
+          "sha256": "e89d8845eb91f479842174bc566e84425f6c0b4f551f99e3207644504775f574",
           "size": 17812
         },
         {
