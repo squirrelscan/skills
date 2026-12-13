@@ -4,17 +4,47 @@
   "skills": [
     {
       "name": "audit-website",
-      "version": "3.4",
+      "version": "3.4.5",
       "files": [
         {
           "path": "README.md",
-          "sha256": "ec2707e9811f10539155a3600f66135d2522cb63b79106ad128884a834d074db",
-          "size": 1152
+          "sha256": "5d2daaee54eeeda71efc9020a9667c6c303ec29c3d42f43cb32630613ad3ffc7",
+          "size": 5959
+        },
+        {
+          "path": "README.md",
+          "sha256": "5d2daaee54eeeda71efc9020a9667c6c303ec29c3d42f43cb32630613ad3ffc7",
+          "size": 5959
+        },
+        {
+          "path": "README.md",
+          "sha256": "5d2daaee54eeeda71efc9020a9667c6c303ec29c3d42f43cb32630613ad3ffc7",
+          "size": 5959
         },
         {
           "path": "SKILL.md",
-          "sha256": "3116db7eec83eb7409a928eab3837bbb0e6198ec3c39d365f1d16acbf0dd215c",
-          "size": 11315
+          "sha256": "5ccafa5bffef118fef132db0ae5f13aaa30dc47875ba0e4eadccb767e564aed4",
+          "size": 11733
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "5ccafa5bffef118fef132db0ae5f13aaa30dc47875ba0e4eadccb767e564aed4",
+          "size": 11733
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "5ccafa5bffef118fef132db0ae5f13aaa30dc47875ba0e4eadccb767e564aed4",
+          "size": 11733
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "22cb834f6708563c2a18a14890c901b729392482bcf68c8c0693cb73fabf6246",
+          "size": 229
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "22cb834f6708563c2a18a14890c901b729392482bcf68c8c0693cb73fabf6246",
+          "size": 229
         },
         {
           "path": "agents/openai.yaml",
@@ -40,12 +70,27 @@
     },
     {
       "name": "squirrelscan",
-      "version": "2.5",
+      "version": "2.5.5",
       "files": [
         {
+          "path": "README.md",
+          "sha256": "080a89c63b63f21f9146bba86651dbfae5198ba2d21664c8d25c60e1d509971a",
+          "size": 5693
+        },
+        {
           "path": "SKILL.md",
-          "sha256": "442ac649d110e07ca47e55eb199789ed39c1a0ebd81e7615869e31666bf93eca",
-          "size": 17812
+          "sha256": "0ce2df994b3555d2c1996221dbbb8cfbe86f5aac9325626ceebf5c97adc62eca",
+          "size": 19161
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "0ce2df994b3555d2c1996221dbbb8cfbe86f5aac9325626ceebf5c97adc62eca",
+          "size": 19161
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "0ce2df994b3555d2c1996221dbbb8cfbe86f5aac9325626ceebf5c97adc62eca",
+          "size": 19161
         },
         {
           "path": "agents/openai.yaml",
