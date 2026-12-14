@@ -8,7 +8,7 @@ Setup guides: [squirrelscan for Claude Code](https://squirrelscan.com/for/claude
 
 ## What is squirrelscan?
 
-[squirrelscan](https://squirrelscan.com) is a website audit tool built for AI agents. It crawls a site, analyzes every page against 380+ rules across SEO, performance, security, accessibility, content, and more, and returns a health score plus concrete, fixable issues.
+[squirrelscan](https://squirrelscan.com) is a website audit tool built for AI agents. It crawls a site, analyzes every page against 380+ rules across performance, security, SEO, accessibility, content, and more, and returns a health score plus concrete, fixable issues.
 
 **Features:**
 

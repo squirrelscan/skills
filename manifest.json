@@ -4,21 +4,21 @@
   "skills": [
     {
       "name": "audit-website",
-      "version": "3.4.5",
+      "version": "3.4.6",
       "files": [
         {
           "path": "README.md",
-          "sha256": "5d2daaee54eeeda71efc9020a9667c6c303ec29c3d42f43cb32630613ad3ffc7",
+          "sha256": "a573011e48dd81cda69f94b594989f57fcf166c3d76b6ca29a9dadbf67191c48",
           "size": 5959
         },
         {
           "path": "SKILL.md",
-          "sha256": "5ccafa5bffef118fef132db0ae5f13aaa30dc47875ba0e4eadccb767e564aed4",
+          "sha256": "50ad735ba1f87962dbc4d0bbe03d7c137386a1713d9e827c7e6773455ec2e085",
           "size": 11733
         },
         {
           "path": "agents/openai.yaml",
-          "sha256": "22cb834f6708563c2a18a14890c901b729392482bcf68c8c0693cb73fabf6246",
+          "sha256": "b262a8c0a70738c5b6bc21ae527d0a1a6f2dd674aa0eefaa1210116f8f0272ee",
           "size": 229
         },
         {
@@ -40,16 +40,16 @@
     },
     {
       "name": "squirrelscan",
-      "version": "2.5.5",
+      "version": "2.5.6",
       "files": [
         {
           "path": "README.md",
-          "sha256": "080a89c63b63f21f9146bba86651dbfae5198ba2d21664c8d25c60e1d509971a",
+          "sha256": "9b1c92470dad161b89c7465e62f2bc05bf3da1584ada55f910ee7ab7d0144bd1",
           "size": 5693
         },
         {
           "path": "SKILL.md",
-          "sha256": "0ce2df994b3555d2c1996221dbbb8cfbe86f5aac9325626ceebf5c97adc62eca",
+          "sha256": "906b155204d3e2ccbc76aa46b6cb258de2ce815ab9477aaa6682b3bf763c30f3",
           "size": 19161
         },
         {
