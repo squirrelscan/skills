@@ -69,15 +69,15 @@ Why aren't my pages indexed? Check robots, canonicals and the sitemap
 Check my meta tags and sitemap and fix the title template
 ```
 
-The agent runs the crawl, core, content, URL, social, language and image rules at surface level, fixes the templates behind the findings and re-audits with `--refresh`.
+The agent runs the crawling and indexing, on-page, content and media rules at surface level, fixes the templates behind the findings and re-audits with `--refresh`.
 
 ## How it works
 
 1. Check the CLI and sign-in status and tell you the cost.
 2. Run `squirrel audit` at `--level surface` with the SEO-related rule categories.
-3. Read errors in `crawl` and `core` first, grouped by template, and check intent before changing anything.
+3. Read errors in `crawl` and `onpage` first, grouped by template, and check intent before changing anything.
 4. Fix in order and re-audit with `--refresh` after the deploy.
-5. Stop when a `--level full` re-audit has no error-severity findings in `crawl` and `core`, and what is left is judgment listed for you.
+5. Stop when a `--level full` re-audit has no error-severity findings in `crawl` and `onpage`, and what is left is judgment listed for you.
 
 ## Related skills
 
