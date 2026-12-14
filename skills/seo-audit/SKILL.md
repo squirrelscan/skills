@@ -5,7 +5,7 @@ license: See LICENSE file in repository root
 compatibility: Requires the squirrel CLI installed and accessible in PATH, or the hosted squirrelscan MCP server connected
 metadata:
   author: squirrelscan
-  version: "0.1.3"
+  version: "0.1.4"
 allowed-tools: Bash(squirrel:*) Read Edit Grep Glob
 ---
 
@@ -28,12 +28,12 @@ Every flag below is checked against the squirrel CLI docs (https://docs.squirrel
 
 ```bash
 squirrel audit https://example.com --level surface \
-  --rule-include crawl,core,content,url,social,i18n,images --format json -o seo.json
+  --rule-include crawl,onpage,content,media --format json -o seo.json
 ```
 
 - `surface` samples one page per URL pattern first (`/blog/{slug}` once), which is what you want: SEO problems are mostly template problems.
 - Links have their own skill (`broken-link-checker`), structured data has `structured-data-audit`, speed has `performance-audit`. They are left out here on purpose.
-- Read `squirrel report <audit-id> --category crawl,core --severity error --format llm` first, then widen.
+- Read `squirrel report <audit-id> --category crawl,onpage --severity error --format llm` first, then widen.
 
 ## Reading the findings
 
@@ -66,7 +66,7 @@ After a deploy, re-audit with `--refresh`: cached HTML would show the old tags.
 
 ## Stop condition
 
-Stop when a `--level full` re-audit has no error-severity findings in `crawl` and `core`, titles and descriptions are unique and in range or waived, and what is left is judgment (thin pages, duplicate intent) listed for the user. Do not promise rankings: say what was fixed and what the tool cannot judge.
+Stop when a `--level full` re-audit has no error-severity findings in `crawl` and `onpage`, titles and descriptions are unique and in range or waived, and what is left is judgment (thin pages, duplicate intent) listed for the user. Do not promise rankings: say what was fixed and what the tool cannot judge.
 
 ## Hand off
 

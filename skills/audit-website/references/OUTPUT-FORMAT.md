@@ -37,7 +37,7 @@ Attributes:
 
 ```xml
 <score overall="85" grade="B">
- <cat name="Core SEO" score="92"/>
+ <cat name="On-page SEO" score="92"/>
  <cat name="Technical SEO" score="88"/>
  <cat name="Content Quality" score="76"/>
 </score>
@@ -65,7 +65,7 @@ Issues are grouped by category with compact inline metadata:
 
 ```xml
 <issues>
- <category name="Core SEO" errors="2" warnings="3">
+ <category name="On-page SEO" errors="2" warnings="3">
   <rule id="core/meta-title" severity="error" status="fail">
    Missing or empty meta title tags
    Desc: Every page should have a unique meta title
@@ -196,13 +196,13 @@ Key fields:
 <audit version="0.0.24">
 <site url="https://example.com" crawled="51" date="2025-01-18T10:30:00Z"/>
 <score overall="78" grade="C">
- <cat name="Core SEO" score="85"/>
+ <cat name="On-page SEO" score="85"/>
  <cat name="Technical SEO" score="92"/>
  <cat name="Performance" score="65"/>
 </score>
 <summary passed="98" warnings="12" failed="5"/>
 <issues>
- <category name="Core SEO" errors="2" warnings="1">
+ <category name="On-page SEO" errors="2" warnings="1">
   <rule id="core/meta-title" severity="error" status="fail">
    Missing meta title on 2 pages
    Desc: Every page should have a unique meta title
